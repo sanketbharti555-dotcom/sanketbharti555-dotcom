@@ -20,6 +20,7 @@
 | Project | Focus | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[Company OS — Core Platform](https://github.com/sanketbharti555-dotcom/company-os-core)** | Multi-tenant SaaS microkernel ERP with auto Google Drive provisioning & validated two-way Sheets sync | TypeScript, NestJS, Next.js 14, PostgreSQL 16 (Prisma + RLS), Redis/BullMQ | [Repository](https://github.com/sanketbharti555-dotcom/company-os-core) · [Live Preview](https://company-os-core.vercel.app) |
+| **[Desktop Hands for Antigravity](https://github.com/sanketbharti555-dotcom/desktop-hands-antigravity)** | 26-tool Windows MCP server & offline Hindi/English TinyASR voice pill (`Alt+S`) with 0-pixel UIA verification & local task memory | Python, MCP, Windows UI Automation, PySide6, Telegram TinyASR | [Repository](https://github.com/sanketbharti555-dotcom/desktop-hands-antigravity) |
 | **[AI Slide & Doc Generator Backend](https://github.com/sanketbharti555-dotcom/slide-maker-backend)** | REST API parsing PDF/DOCX files to generate `.pptx` decks and `.docx` documents | Node.js, Express, PptxGenJS, docx, pdf-parse, Mammoth | [Repository](https://github.com/sanketbharti555-dotcom/slide-maker-backend) |
 | **[Personal Portfolio Website](https://sanketbharti555-dotcom.github.io/)** | Interactive 10-stage problem-solving framework, 10-point skill explorer & case studies | React 18, TypeScript, Vite, Tailwind CSS, GitHub Actions | [Live Website](https://sanketbharti555-dotcom.github.io/) |
 
